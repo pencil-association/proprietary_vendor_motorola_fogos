@@ -398,12 +398,3 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/fogos/proprietary/product/etc/sysconfig/hiddenapi-whitelist-com.motorola.camera3.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/hiddenapi-whitelist-com.motorola.camera3.xml \
     vendor/motorola/fogos/proprietary/product/etc/sysconfig/initial-package-stopped-states-com.motorola.camera3.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/initial-package-stopped-states-com.motorola.camera3.xml \
     vendor/motorola/fogos/proprietary/system/etc/permissions/com.motorola.motosignature.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.motorola.motosignature.xml
-
-PRODUCT_PACKAGES += \
-    MotoSignature2App \
-    MotoSignatureApp \
-    MotCamera3AI \
-    MotoSettingsProviderOverlayDPPCamera \
-    MotCamera4 \
-    com.motorola.motosignature \
-    motsettings
